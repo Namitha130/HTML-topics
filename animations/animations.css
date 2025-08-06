@@ -1,0 +1,56 @@
+/* div {
+  background-color: red;
+  width: 200px;
+  height: 200px;
+  animation-duration: 2s;
+  animation-name: circle;
+    animation-iteration-count: 1;
+  animation-timing-function: linear;
+}
+
+@keyframes circle {
+  0% {
+    transform: rotate(45deg);
+    background-color: red;
+  }
+   25% {
+    transform: rotate(90deg);
+  background-color: yellow;
+  }
+   50% {
+    transform: rotate(180deg);
+      background-color: purple;
+  }
+   75% {
+    transform: rotate(270deg);
+      background-color: green;
+  }
+   100% {
+    transform: rotate(360deg);
+      background-color: blue;
+  }
+
+} */
+body{
+    background-color: rgb(160, 188, 239);
+}
+
+img{
+    transform: rotate(240deg);
+    transition: ease;
+    animation-name: bubble;
+}
+
+@keyframes bubble{
+    0% {
+        transform: scale(100px);
+    }
+       50% {
+        transform: scale(70px);
+    }
+       100% {
+        transform: scale(100px);
+    }
+     
+
+}

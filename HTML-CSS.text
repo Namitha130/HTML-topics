@@ -1,0 +1,57 @@
+1. <label> -- caption for input tags
+2. <legend> -- caption for the fieldset
+3. <fieldset> --  draws a border by making all the related elements in a group. used asa container
+
+4. <menu> <ul> -- both are similar used to list the item
+
+5. <meta> --- defines metadata (information) about an HTML document. 
+            always go inside the <head> 
+             used to specify character set, page description, keywords, author of the document, and viewport settings.
+6. <nav> --- defines a set of navigation links.
+
+
+7. <object> --- defines a container for an external resource.
+
+8. <datalist>--- specifies a list of pre-defined options for an <input> element
+
+        syntax:   <input type="list"  list="cars">
+                  <datalist id="cars">
+                        <option value="volvo"> volvo</option>
+                      <option value="innova"> innova</option>
+                      <option value="indica"> indica</option>
+                  </datalist>
+
+8. <progress> -- represents the completion progress of a task. (pole)
+
+    syntax:    <label for="file">Downloading progress:</label>
+                <progress id="file" value="32" max="100"> 32% </progress>
+
+9. <details> --- 
+    tag is often used to create an interactive widget that
+                  the user can open and close. 
+    
+    By default, the widget is closed. When open, it expands, and displays the content within.
+    
+    The <summary> ---defines a visible heading for the <details> element. 
+    
+    The heading can be clicked to view/hide the details.
+   
+   syntax:    <details>
+                <summary>Epcot Center</summary>
+                <p>Epcot is a theme park at Walt Disney World Resort featuring exciting attractions, international pavilions, award-winning fireworks and seasonal special events.</p>
+              </details>
+
+
+
+10.  What are the various formatting tags in HTML?
+    <b> - makes text bold
+    <i> - makes text italic
+    <em> - makes text italic but with added semantics importance
+    <big> - increases the font size of the text by one unit
+    <small> - decreases the font size of the text by one unit
+    <sub> - makes the text a subscript H₂O
+    <sup> - makes the text a superscript 3²
+    <del> - displays as strike out text
+    <strong> - marks the text as important
+    <mark> - highlights the text
+    <ins> - displays as added text

@@ -1,0 +1,105 @@
+# HTML Notes
+
+1 Is HTML Considered a Programming Language ?**
+
+    **HTML (HyperText Markup Language) is not considered a programming language**
+    used to structure content on the web. 
+    HTML defines the elements and their relationships within a document, 
+    primarily focusing on presentation and structure rather than implementing algorithms or logic.
+
+# Features:
+
+- **Structure Definition:** Markup languages define the structure of content, specifying elements and their arrangement.
+- **Document Presentation:** They enable the presentation of content, guiding how it should be displayed or rendered.
+- **Tag-Based Syntax:** Markup languages use tags to enclose elements, providing a hierarchical structure to content.
+- **Cross-Platform Compatibility:** Markup languages are platform-independent, ensuring consistency in rendering on various devices and browsers.
+
+2. Programming Language:
+
+    A programming language is a set of rules and syntax used to instruct computers to perform specific tasks. 
+    programming languages, such as Python, Java, or C++, 
+    allow for the creation of algorithms, logical operations, and the execution of complex functionalities.
+
+3. What are HTML Entities?
+    In HTML some characters are reserved like ‘<’, ‘>’, ‘/’, etc. To use these characters in
+    our webpage we need to use the character entities called HTML Entities.
+
+4. Describe HTML layout structure.
+    Every web page has different components to display the content and in a 
+    specific UI. 
+    But still, there are few things which are templated and are globally
+    accepted way to structure the web page, such as:
+
+    <header>: Stores the starting information about the web page.
+    <footer>: Represents the last section of the page.
+    <nav>: The navigation menu of the HTML page.
+    <article>: It is a set of information.
+    <section>: It is used inside the article block to define the basic structure of a
+    page.
+    <aside>: Sidebar content of the page
+
+5. How to optimize website assets loading?
+    To optimize website load time we need to optimize its asset loading and for that:
+    CDN hosting - A CDN or content delivery network is geographically distributed
+        servers to help reduce latency.
+    File compression - This is a method that helps to reduce the size of an asset to
+        reduce the data transfer    
+    File concatenation - This reduces the number of HTTP calls
+    Minify scripts - This reduces the overall file size of js and CSS files
+    Parallel downloads - Hosting assets in multiple subdomains can help to bypass
+        the download limit of 6 assets per domain of all modern browsers. This can be
+        configured but most general users never modify these settings.
+    Lazy Loading - Instead of loading all the assets at once, the non-critical assets
+        can be loaded on a need basis.
+
+
+
+7. What are the differen <!DOCTYPE html>
+ <html> 
+<head> 
+<meta charset="UTF-8"> 
+... 
+... 
+</head> 
+... 
+</html>t kinds of Doctypes available?
+    Strict Doctype 
+    Transitional Doctype
+    Frameset Doctype
+
+8. Please explain how to indicate the character set being used
+   by a document in HTML?
+ The character set is defined in <meta> tag inside <head> element
+
+    <!DOCTYPE html>
+    <html> 
+        <head> 
+            <meta charset="UTF-8"> 
+        </head> 
+    </html>
+9. Semantic elements = elements with a meaning.
+<strong> → Semantic: Tells the browser and assistive technologies (like screen readers) that the text is important.
+<b> → Non-Semantic: Only applies bold styling with no meaning attached.
+
+ 10.   What are some of the advantages of HTML5 over its previous
+ versions?
+ Some advantages of HTML5 are:
+    It has Multimedia Support.
+        HTML5 makes it easy to embed audio and video without plugins like Flash.
+    It has the capabilities to store offline data using SQL databases and application
+    cache.
+        HTML5 supports offline storage using technologies like:
+        Web SQL 
+        LocalStorage and SessionStorage
+        Application Cache
+    Javascript can be run in the background.  --  Web Workers 
+        HTML5 introduced Web Workers that allow scripts to run in the background without blocking the main UI thread.
+    HTML5 also allows users to draw various shapes like rectangles, circles, triangles,
+        The <canvas> element allows for dynamic, scriptable rendering of shapes and images.
+    Included new Semantic tags and form control tags.
+        <header>Website Title or Navigation</header>
+        <nav>Main navigation menu</nav>
+        <article>Independent, self-contained content</article>
+        <section>A related group of content</section>
+        <aside>Sidebar or extra content</aside>
+        <footer>Footer of the document or section</footer>
